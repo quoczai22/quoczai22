@@ -1747,13 +1747,13 @@
       animation-name: kf_c169;
     }
     @keyframes kf_c170 {
-      0% { fill: var(--c1); }
-      35.26% { fill: var(--c1); }
+      0% { fill: var(--c4); }
+      35.26% { fill: var(--c4); }
       35.36% { fill: var(--ce); }
       100% { fill: var(--ce); }
     }
     .c170 {
-      fill: var(--c1);
+      fill: var(--c4);
       animation-name: kf_c170;
     }@keyframes marioMove {
   0.00% { transform: translate(-3px, -3px); }
@@ -3047,7 +3047,7 @@
       100% { opacity: 1; transform: scaleY(1); }
     }
     .u86 {
-      fill: var(--c1);
+      fill: var(--c4);
       transform-origin: 426.5px 156px;
       animation-name: kf_u86;
     }
